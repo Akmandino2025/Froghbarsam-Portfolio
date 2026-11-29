@@ -56,7 +56,7 @@ export const PERSONAL_INFO = {
       detail: { fa: 'از طریق استانداردسازی و سامانه‌ها', en: 'Via process modernization' },
     },
   ],
-heroPortrait: heroPortrait,
+  heroPortrait: heroPortrait,
   boardroomImage: '/assets/aistudio/1721048612194_47cc8fe8.jpg',
   workspaceImage: '/assets/aistudio/1721048336742_6a801dfc.jpg',
 };
