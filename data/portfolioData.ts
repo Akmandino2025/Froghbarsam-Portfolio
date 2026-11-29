@@ -1,3 +1,5 @@
+import heroPortrait from '../assets/images/executive_portrait_harmonized_1793972797118.jpg';
+
 import { Milestone, Competency, Certification, CareerAchievement, LeadershipPillar } from '../types';
 
 export const PERSONAL_INFO = {
@@ -54,7 +56,7 @@ export const PERSONAL_INFO = {
       detail: { fa: 'از طریق استانداردسازی و سامانه‌ها', en: 'Via process modernization' },
     },
   ],
- heroPortrait: '/executive_portrait_harmonized_1793972797118.jpg',
+heroPortrait: heroPortrait,
   boardroomImage: '/assets/aistudio/1721048612194_47cc8fe8.jpg',
   workspaceImage: '/assets/aistudio/1721048336742_6a801dfc.jpg',
 };
